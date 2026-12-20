@@ -14,7 +14,7 @@
 
 <br><br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao-dev-0d1117?style=flat-square\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao--dev-0d1117?style=flat-square\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Luiz-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/joao-luiz-fermino-brandao-14b482352/)
 [![Visitors](https://komarev.com/ghpvc/?username=joaobrandao-dev\&style=flat-square\&color=161b22\&label=VISITANTES)](https://github.com/joaobrandao-dev)
 
@@ -114,7 +114,7 @@ Desenvolvimento de Software
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao-dev-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao--dev-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Luiz-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/joao-luiz-fermino-brandao-14b482352/)
 
