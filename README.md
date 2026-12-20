@@ -8,15 +8,15 @@
 
 <br>
 
-<a href="https://joaodobaile011.github.io/Portfolio/">
+<a href="https://joaobrandao-dev.github.io/Portfolio/">
 <img src="https://img.shields.io/badge/MEU%20PORTF%C3%93LIO-Visitar%20site-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br><br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-joaodobaile011-0d1117?style=flat-square\&logo=github\&logoColor=white)](https://github.com/joaodobaile011)
+[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao-dev--0d1117?style=flat-square\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Luiz-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/joao-luiz-fermino-brandao-14b482352/)
-[![Visitors](https://komarev.com/ghpvc/?username=joaodobaile011\&style=flat-square\&color=161b22\&label=VISITANTES)](https://github.com/joaodobaile011)
+[![Visitors](https://komarev.com/ghpvc/?username=joaobrandao-dev\&style=flat-square\&color=161b22\&label=VISITANTES)](https://github.com/joaobrandao-dev)
 
 </div>
 
@@ -66,7 +66,7 @@ Projeto web interativo desenvolvido como projeto pessoal e personalizado.
 
 <br>
 
-<a href="https://joaodobaile011.github.io/totota/">
+<a href="https://joaobrandao-dev.github.io/totota/">
 <img src="https://img.shields.io/badge/Visualizar%20projeto-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 
@@ -88,7 +88,7 @@ Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades 
 
 <br>
 
-<a href="https://joaodobaile011.github.io/Portfolio/">
+<a href="https://joaobrandao-dev.github.io/Portfolio/">
 <img src="https://img.shields.io/badge/Visualizar%20portf%C3%B3lio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 
@@ -114,7 +114,7 @@ Desenvolvimento de Software
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-joaodobaile011-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/joaodobaile011)
+[![GitHub](https://img.shields.io/badge/GitHub-joaobrandao-dev-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/joaobrandao-dev)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Luiz-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/joao-luiz-fermino-brandao-14b482352/)
 
